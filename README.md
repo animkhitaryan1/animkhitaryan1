@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ani Mkhtitaryan
+# 👋 Hi, I'm Ani Mkhitaryan
 
 🎯 **Full Stack Developer** | Tech enthusiast | Passionate about building seamless digital experiences
 
